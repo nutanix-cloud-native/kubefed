@@ -54,7 +54,7 @@ endif
 BUILDMNT = /go/src/$(GOTARGET)
 # The version here should match the version of go configured in
 # .github/workflows files and go.mod.
-BUILD_IMAGE ?= golang:1.26.0
+BUILD_IMAGE ?= golang:1.26.11
 
 HYPERFED_TARGET = bin/hyperfed
 CONTROLLER_TARGET = bin/controller-manager
